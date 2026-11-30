@@ -96,3 +96,7 @@ Snapshot creation returns a UUID only after a successful database insert and thr
 ## License
 
 Licensed under the [GPLv2 or later](./LICENSE). Not affiliated with Automattic or WooCommerce.
+
+## WordPress.org Developer Verification
+
+Official WordPress.org account: `kittenlabs` (`kittenlabs.xrm@gmail.com`) — verification token: `wordpressorg-kittenlabs-verification`

@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: StoreGuard MCP for WooCommerce
- * Plugin URI: https://storeguard-mcp.kittenlabs-hq.workers.dev/
+ * Plugin URI: https://storeguard.kittenlabs.dev/
  * Description: Safety-first Read-Only MCP Server for WooCommerce HPOS. Connects Claude Desktop & Cursor in 30 seconds with 6 free audit tools and extensible write guardrails.
  * Version: 1.0.0
  * Requires at least: 6.4
@@ -10,7 +10,7 @@
  * WC tested up to: 9.5
  * Requires Plugins: woocommerce
  * Author: KittenLabs
- * Author URI: https://github.com/yefanTao
+ * Author URI: https://kittenlabs.dev
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: storeguard-mcp-for-woocommerce

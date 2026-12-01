@@ -28,7 +28,7 @@ Safety-first Read-Only MCP server for WooCommerce HPOS. Connects Claude Desktop 
   * `broken_sku_finder` — Detects missing SKUs, duplicate SKUs, zero prices, inverted sale prices, and missing featured images.
   * `product_seo_audit` — Audits titles, Yoast/RankMath/StoreGuard SEO meta, short descriptions, and image alt text.
 * **Persistent Audit Log**: Every MCP request is logged in `wp_storeguard_audit_log` with tool name, mode, decision, reason, and duration.
-* **Extensible Guardrail Architecture**: Optional add-ons (including [StoreGuard MCP Pro](https://storeguard-mcp.kittenlabs-hq.workers.dev/)) can register guarded write tools via `storeguard_mcp_registered_write_tools` with mandatory Dry-Run diffs, configurable price-delta & batch caps, and `wp_storeguard_snapshots` 1-click rollback.
+* **Extensible Guardrail Architecture**: Optional add-ons (including [StoreGuard MCP Pro](https://storeguard.kittenlabs.dev/)) can register guarded write tools via `storeguard_mcp_registered_write_tools` with mandatory Dry-Run diffs, configurable price-delta & batch caps, and `wp_storeguard_snapshots` 1-click rollback.
 
 == Installation ==
 
